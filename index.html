@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mirvika Jewellers — Timeless Jewellery. Personal Offers.</title>
+  <meta name="description" content="Shop premium Indian jewellery at Mirvika Jewellers. Browse rings, earrings, necklaces, bangles and more — and make a personal offer on any piece.">
+  <meta property="og:title" content="Mirvika Jewellers — Luxury, with a conversation.">
+  <meta property="og:description" content="Timeless jewellery. Personal service. A better way to bargain.">
+  <meta property="og:type" content="website">l
+  <link rel="canonical" href="/">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<!-- ===========================
+     ANNOUNCEMENT BAR
+     =========================== -->
+<div id="announcement-bar" role="banner" aria-label="Site announcements">
+  <div class="bar-items">
+    <div class="bar-item">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+      Complimentary gift wrapping
+    </div>
+    <span class="bar-sep" aria-hidden="true">·</span>
+    <div class="bar-item">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Quality assured
+    </div>
+    <span class="bar-sep" aria-hidden="true">·</span>
+    <div class="bar-item">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Personal offers available
+    </div>
+  </div>
+</div>
+
+<!-- ===========================
+     HEADER
+     =========================== -->
+<header id="site-header" role="banner">
+  <div class="container">
+    <div class="header-inner">
+      <!-- Hamburger -->
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Logo -->
+      <a href="index.html" class="site-logo" aria-label="Mirvika Jewellers home">
+        Mirvika
+        <span>Jewellers</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="site-nav" role="navigation" aria-label="Main navigation">
+        <a href="shop.html?cat=all" class="nav-link">Collections</a>
+        <a href="shop.html?new=1" class="nav-link">New Arrivals</a>
+        <a href="shop.html?bestseller=1" class="nav-link">Bestsellers</a>
+        <a href="shop.html?cat=all" class="nav-link">Jewellery</a>
+        <a href="shop.html?occasion=Gift" class="nav-link">Gifts</a>
+        <a href="story.html" class="nav-link">Our Story</a>
+        <a href="#the-offer" class="nav-link nav-link--offer">The Mirvika Offer™</a>
+      </nav>
+
+      <!-- Actions -->
+      <div class="header-actions">
+        <button class="header-icon-btn" data-open-search aria-label="Search jewellery">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg>
+        </button>
+        <a href="wishlist.html" class="header-icon-btn" aria-label="View wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="badge wishlist-badge" style="display:none">0</span>
+        </a>
+        <button class="header-icon-btn" data-open-bag aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke-linecap="round" stroke-linejoin="round"/><line x1="3" y1="6" x2="21" y2="6" stroke-linecap="round"/><path d="M16 10a4 4 0 01-8 0" stroke-linecap="round"/></svg>
+          <span class="badge cart-badge" style="display:none">0</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav Overlay -->
+<nav id="mobile-nav" class="mobile-nav" role="navigation" aria-label="Mobile navigation" aria-hidden="true">
+  <button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close menu">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+  </button>
+  <a href="index.html" class="site-logo" style="color:var(--text-primary)">Mirvika <span>Jewellers</span></a>
+  <div class="mobile-nav-links">
+    <a href="shop.html?cat=all">Collections</a>
+    <a href="shop.html?new=1">New Arrivals</a>
+    <a href="shop.html?bestseller=1">Bestsellers</a>
+    <a href="shop.html?occasion=Gift">Gifts</a>
+    <a href="story.html">Our Story</a>
+    <a href="#the-offer" style="color:var(--gold)">The Mirvika Offer™</a>
+  </div>
+</nav>
+
+<!-- ===========================
+     HERO
+     =========================== -->
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="hero__left">
+    <div class="hero__eyebrow">The Art of Adornment</div>
+
+    <h1 id="hero-heading" class="hero__heading">
+      Jewellery that feels<br><em>like yours.</em>
+    </h1>
+
+    <p class="hero__copy">
+      Timeless pieces, thoughtfully crafted — with one little tradition brought online: you can make us an offer.
+    </p>
+
+    <div class="hero__ctas">
+      <a href="shop.html?cat=all" class="btn btn--primary btn--lg">Explore Pieces</a>
+      <a href="#the-offer" class="hero__secondary-cta">
+        Discover The Mirvika Offer™
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 12h14M12 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero__right" aria-hidden="true">
+    <img src="assets/images/hero_necklace.jpg" alt="Luxury gold pendant necklace on cream fabric" class="hero__img">
+  </div>
+</section>
+
+<!-- ===========================
+     TRUST STRIP
+     =========================== -->
+<section class="trust-strip" aria-label="Our promises">
+  <div class="container">
+    <div class="trust-strip__inner">
+      <div class="trust-item">
+        <div class="trust-item__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="trust-item__title">Premium Finish</div>
+          <div class="trust-item__desc">Made to be treasured</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="trust-item__title">Quality Assured</div>
+          <div class="trust-item__desc">Carefully selected pieces</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="trust-item__title">Personal Bargaining</div>
+          <div class="trust-item__desc">Make an offer on any piece</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-item__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <div>
+          <div class="trust-item__title">Gift Ready</div>
+          <div class="trust-item__desc">Elegant packaging included</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     COLLECTIONS
+     =========================== -->
+<section class="section-pad" aria-labelledby="collections-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-10)">
+      <div class="section-label reveal">Explore</div>
+      <h2 id="collections-heading" class="section-heading reveal reveal-delay-1">The Collections</h2>
+    </div>
+
+    <div class="collections-grid">
+      <a href="shop.html?cat=Rings" class="collection-card reveal" aria-label="Shop Rings">
+        <img src="assets/images/col_rings.jpg" alt="Gold solitaire ring on cream fabric" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Rings</div>
+          <div class="collection-card__desc">Made to mean more.</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Earrings" class="collection-card reveal reveal-delay-1" aria-label="Shop Earrings">
+        <img src="assets/images/col_earrings.jpg" alt="Gold drop earrings with gems" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Earrings</div>
+          <div class="collection-card__desc">Worn, loved, remembered.</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Necklaces" class="collection-card reveal reveal-delay-2" aria-label="Shop Necklaces">
+        <img src="assets/images/col_necklaces.jpg" alt="Gold pendant necklace on linen" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Necklaces</div>
+          <div class="collection-card__desc">Close to the heart.</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Bracelets" class="collection-card reveal reveal-delay-3" aria-label="Shop Bracelets">
+        <img src="assets/images/col_bracelets.jpg" alt="Diamond tennis bracelet on fabric" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Bracelets</div>
+          <div class="collection-card__desc">Effortlessly beautiful.</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Bangles" class="collection-card reveal" aria-label="Shop Bangles">
+        <img src="assets/images/col_bangles.jpg" alt="Traditional gold bangles" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Bangles</div>
+          <div class="collection-card__desc">Heritage, reimagined.</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Chains" class="collection-card reveal reveal-delay-1" aria-label="Shop Chains">
+        <img src="assets/images/col_necklaces.jpg" alt="Delicate gold chain" class="collection-card__img" loading="lazy" style="filter:brightness(1.05)">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Chains</div>
+          <div class="collection-card__desc">Layered or alone.</div>
+        </div>
+      </a>
+      <a href="shop.html?cat=Pendants" class="collection-card reveal reveal-delay-2" aria-label="Shop Pendants">
+        <img src="assets/images/col_pendants.jpg" alt="Gold diamond pendant" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Pendants</div>
+          <div class="collection-card__desc">A token, a treasure.</div>
+        </div>
+      </a>
+      <a href="shop.html?occasion=Gift" class="collection-card reveal reveal-delay-3" aria-label="Shop Gifts">
+        <img src="assets/images/philosophy.jpg" alt="Curated jewellery gifts" class="collection-card__img" loading="lazy">
+        <div class="collection-card__overlay">
+          <div class="collection-card__name">Gifts</div>
+          <div class="collection-card__desc">For every someone special.</div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     FIND YOUR JEWELLERY QUIZ
+     =========================== -->
+<section class="section-pad--sm" aria-labelledby="quiz-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-8)">
+      <div class="section-label reveal">Personal Discovery</div>
+      <h2 id="quiz-heading" class="section-heading reveal reveal-delay-1">Find the piece<br>that feels like <em>you.</em></h2>
+    </div>
+
+    <div class="quiz-wrap reveal">
+      <!-- Progress dots -->
+      <div class="quiz-progress" id="quiz-progress" aria-label="Quiz progress">
+        <div class="quiz-dot active" id="dot-0"></div>
+        <div class="quiz-dot" id="dot-1"></div>
+        <div class="quiz-dot" id="dot-2"></div>
+      </div>
+
+      <!-- Step 1: Occasion -->
+      <div class="quiz-step active" id="quiz-step-0">
+        <p class="quiz-question">What are you shopping for?</p>
+        <div class="quiz-options" role="group" aria-labelledby="quiz-heading">
+          <div class="quiz-option" data-step="0" data-value="Everyday">Everyday</div>
+          <div class="quiz-option" data-step="0" data-value="Wedding">Wedding</div>
+          <div class="quiz-option" data-step="0" data-value="Party">Party</div>
+          <div class="quiz-option" data-step="0" data-value="Gift">A Gift</div>
+        </div>
+        <div style="text-align:center">
+          <button class="btn btn--outline-ivory btn--sm" onclick="quizNext(0)" id="quiz-next-0" style="display:none">Continue →</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Style -->
+      <div class="quiz-step" id="quiz-step-1">
+        <p class="quiz-question">What style speaks to you?</p>
+        <div class="quiz-options" role="group" aria-labelledby="quiz-heading">
+          <div class="quiz-option" data-step="1" data-value="Minimal">Minimal</div>
+          <div class="quiz-option" data-step="1" data-value="Classic">Classic</div>
+          <div class="quiz-option" data-step="1" data-value="Statement">Statement</div>
+          <div class="quiz-option" data-step="1" data-value="Contemporary">Contemporary</div>
+        </div>
+        <div style="text-align:center">
+          <button class="btn btn--outline-ivory btn--sm" onclick="quizNext(1)" id="quiz-next-1" style="display:none">Continue →</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Budget -->
+      <div class="quiz-step" id="quiz-step-2">
+        <p class="quiz-question">What is your budget?</p>
+        <div class="quiz-options" role="group" aria-labelledby="quiz-heading">
+          <div class="quiz-option" data-step="2" data-value="Under ₹5,000">Under ₹5,000</div>
+          <div class="quiz-option" data-step="2" data-value="₹5,000–₹15,000">₹5,000–₹15,000</div>
+          <div class="quiz-option" data-step="2" data-value="₹15,000–₹30,000">₹15,000–₹30,000</div>
+          <div class="quiz-option" data-step="2" data-value="₹30,000+">₹30,000+</div>
+        </div>
+        <div style="text-align:center">
+          <button class="btn btn--gold btn--sm" onclick="quizFinish()" id="quiz-finish-btn" style="display:none">Show My Pieces</button>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="quiz-step" id="quiz-step-results">
+        <p class="quiz-question" style="margin-bottom:var(--space-4)">We found pieces <em style="color:var(--champagne)">you may love.</em></p>
+        <div id="quiz-results-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--space-4);margin-bottom:var(--space-6)"></div>
+        <div style="text-align:center">
+          <button class="btn btn--outline-ivory btn--sm" onclick="quizReset()">Start over</button>
+          &nbsp;&nbsp;
+          <a href="shop.html?cat=all" class="btn btn--gold btn--sm">Browse all pieces</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     MIRVIKA PHILOSOPHY
+     =========================== -->
+<section class="philosophy-section section-pad" aria-labelledby="philosophy-heading">
+  <div class="philosophy-img-wrap reveal">
+    <img src="assets/images/philosophy.jpg" alt="Premium gold jewellery arrangement on dark velvet" loading="lazy">
+  </div>
+  <div class="philosophy-content">
+    <div class="section-label">The Mirvika Philosophy</div>
+    <h2 id="philosophy-heading" class="section-heading reveal">Luxury should feel <em>personal.</em></h2>
+    <p class="philosophy-body reveal reveal-delay-1">
+      Mirvika Jewellers was born from a simple belief: that buying jewellery should feel the way it always has in India — like a conversation with someone who genuinely cares.
+      <br><br>
+      We bring timeless craftsmanship together with a modern way of shopping. Browse beautiful pieces. Make an offer. Let us respond. That dialogue — that quiet negotiation between you and us — is something no big brand has ever brought online. Until now.
+    </p>
+    <div class="philosophy-offer-box reveal reveal-delay-2">
+      <div class="philosophy-offer-box__title">The Mirvika Offer™</div>
+      <div class="philosophy-offer-box__text">
+        "Love it? Name your price." We believe every piece deserves the right home — and sometimes, that means finding a number that feels right for both of us.
+      </div>
+    </div>
+    <div style="margin-top:var(--space-6)" class="reveal reveal-delay-3">
+      <a href="story.html" class="btn btn--outline-ivory">Read Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     BESTSELLERS — THE MIRVIKA EDIT
+     =========================== -->
+<section class="section-pad" style="background:var(--cream)" aria-labelledby="bestsellers-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-10)">
+      <div class="section-label reveal">Featured</div>
+      <h2 id="bestsellers-heading" class="section-heading reveal reveal-delay-1">The Mirvika <em>Edit</em></h2>
+      <p class="reveal reveal-delay-2" style="font-family:var(--font-serif);font-style:italic;color:var(--text-muted);font-size:var(--text-lg);margin-top:var(--space-3);font-weight:300">Our most loved pieces, curated for you.</p>
+    </div>
+
+    <div class="bestsellers-grid" id="bestsellers-grid">
+      <!-- Rendered by home.js -->
+    </div>
+
+    <div class="text-center" style="margin-top:var(--space-10)">
+      <a href="shop.html?cat=all" class="btn btn--outline">View All Pieces</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     THE MIRVIKA OFFER™ EXPLAINER
+     =========================== -->
+<section class="offer-explainer" id="the-offer" aria-labelledby="offer-heading">
+  <div class="container">
+    <div class="offer-explainer__inner">
+      <div>
+        <div class="section-label reveal">How It Works</div>
+        <h2 id="offer-heading" class="section-heading reveal reveal-delay-1">
+          Your style.<br>Your piece.<br><em>Your offer.</em>
+        </h2>
+        <p class="reveal reveal-delay-2" style="font-family:var(--font-serif);font-style:italic;font-size:var(--text-lg);color:var(--text-muted);margin-top:var(--space-4);font-weight:300;max-width:400px">
+          We've brought back the most human part of jewellery shopping — a personal conversation about price.
+        </p>
+
+        <div class="offer-steps">
+          <div class="offer-step reveal">
+            <div class="offer-step__num">1</div>
+            <div>
+              <div class="offer-step__title">Find a piece you love</div>
+              <div class="offer-step__desc">Browse our collections. Take your time. When something catches your eye, that's the one.</div>
+            </div>
+          </div>
+          <div class="offer-step reveal reveal-delay-1">
+            <div class="offer-step__num">2</div>
+            <div>
+              <div class="offer-step__title">Make your offer</div>
+              <div class="offer-step__desc">Click "Make an Offer" and name a price that feels right to you. We treat every offer with respect.</div>
+            </div>
+          </div>
+          <div class="offer-step reveal reveal-delay-2">
+            <div class="offer-step__num">3</div>
+            <div>
+              <div class="offer-step__title">We respond instantly</div>
+              <div class="offer-step__desc">Accept, counter, or adjust. We find a number that works for both of us — no awkwardness.</div>
+            </div>
+          </div>
+          <div class="offer-step reveal reveal-delay-3">
+            <div class="offer-step__num">4</div>
+            <div>
+              <div class="offer-step__title">Complete on WhatsApp</div>
+              <div class="offer-step__desc">Once your price is locked in, our team is with you on WhatsApp to confirm and complete your order personally.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mock conversation -->
+      <div class="offer-conversation reveal reveal-delay-2">
+        <div class="conv-header">
+          <div class="conv-header-dot"></div>
+          <div class="conv-header-logo">Mirvika Jewellers</div>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-faint)" stroke-width="1.5" style="margin-left:auto"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="conv-messages">
+          <div class="conv-msg conv-msg--customer">
+            <div class="conv-bubble">I love the Aurelia Solitaire Ring.<br>Would you accept ₹17,500?</div>
+            <div class="conv-msg__time">Just now</div>
+          </div>
+          <div class="conv-msg conv-msg--brand">
+            <div class="conv-bubble">We're very close. How about ₹17,800? That's our best offer for you — and it includes gift wrapping.</div>
+            <div class="conv-msg__time">Instant</div>
+          </div>
+          <div class="conv-msg conv-msg--customer">
+            <div class="conv-bubble">That works perfectly, thank you!</div>
+            <div class="conv-msg__time">Just now</div>
+          </div>
+          <div class="conv-accepted">
+            <p>✓ Offer accepted</p>
+            <strong>₹17,800</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     GIFT MODE
+     =========================== -->
+<section class="section-pad gift-section" aria-labelledby="gift-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-10)">
+      <div class="section-label reveal">Perfect Gifts</div>
+      <h2 id="gift-heading" class="section-heading reveal reveal-delay-1">Jewellery made<br>for <em>giving.</em></h2>
+    </div>
+
+    <div class="gift-occasions-grid" id="gift-occasions-grid">
+      <div class="gift-option reveal" data-occasion="Birthday" onclick="selectGiftOccasion(this, 'Birthday')">
+        <div class="gift-option__icon">🎂</div>
+        <div class="gift-option__label">Birthday</div>
+      </div>
+      <div class="gift-option reveal reveal-delay-1" data-occasion="Anniversary" onclick="selectGiftOccasion(this, 'Anniversary')">
+        <div class="gift-option__icon">💍</div>
+        <div class="gift-option__label">Anniversary</div>
+      </div>
+      <div class="gift-option reveal reveal-delay-2" data-occasion="Wedding" onclick="selectGiftOccasion(this, 'Wedding')">
+        <div class="gift-option__icon">💐</div>
+        <div class="gift-option__label">Wedding</div>
+      </div>
+      <div class="gift-option reveal reveal-delay-3" data-occasion="Gift" onclick="selectGiftOccasion(this, 'Gift')">
+        <div class="gift-option__icon">🎁</div>
+        <div class="gift-option__label">Just Because</div>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-bottom:var(--space-6)">
+      <p style="font-size:var(--text-sm);color:var(--text-muted);margin-bottom:var(--space-4)">And your budget?</p>
+      <div class="gift-budget-btns" role="group" aria-label="Budget filters">
+        <button class="gift-budget-btn" data-budget="Under ₹5,000">Under ₹5,000</button>
+        <button class="gift-budget-btn" data-budget="₹5,000–₹15,000">₹5,000–₹15,000</button>
+        <button class="gift-budget-btn" data-budget="₹15,000–₹30,000">₹15,000–₹30,000</button>
+        <button class="gift-budget-btn" data-budget="₹30,000+">₹30,000+</button>
+      </div>
+    </div>
+
+    <div id="gift-products-grid" class="bestsellers-grid" style="display:none"></div>
+    <div id="gift-cta" class="text-center" style="margin-top:var(--space-6);display:none">
+      <a href="shop.html?occasion=Gift" class="btn btn--primary">Browse All Gifts</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     LIFESTYLE IMAGE SECTION
+     =========================== -->
+<section aria-hidden="true" style="overflow:hidden;line-height:0">
+  <img src="assets/images/lifestyle_model.jpg" alt="Model wearing Mirvika gold necklace and earrings" style="width:100%;height:clamp(280px,40vw,520px);object-fit:cover;object-position:center 30%">
+</section>
+
+<!-- ===========================
+     TALK TO A JEWELLER
+     =========================== -->
+<section class="talk-section section-pad" aria-labelledby="talk-heading">
+  <div class="container container--sm">
+    <div class="section-label">Personal Service</div>
+    <h2 id="talk-heading" class="section-heading reveal" style="color:var(--ivory);margin-top:var(--space-3);margin-bottom:var(--space-4)">
+      Not sure what to choose?
+    </h2>
+    <p class="talk-body reveal reveal-delay-1">
+      Speak with a Mirvika Jewellery Consultant. We're here to help you find the <em>perfect</em> piece — or create something entirely new.
+    </p>
+    <div class="talk-ctas reveal reveal-delay-2">
+      <a href="https://wa.me/91XXXXXXXXXX?text=Hello%20Mirvika%20Jewellers%2C%20I%27d%20like%20some%20help%20choosing%20jewellery." class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Chat on WhatsApp
+      </a>
+      <button class="btn btn--outline-ivory btn--lg" onclick="showToast('A consultant will call you soon. Thank you.')">Request a Call</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     TESTIMONIALS
+     =========================== -->
+<section class="section-pad" style="background:var(--cream)" aria-labelledby="testimonials-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-10)">
+      <div class="section-label reveal">What They Say</div>
+      <h2 id="testimonials-heading" class="section-heading reveal reveal-delay-1">Worn with <em>love.</em></h2>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:var(--space-4)">
+      <div class="testimonial-card reveal">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">The jewellery was beautiful, but what surprised me most was being able to negotiate the price online. It felt so personal, like talking to an actual jeweller. I ended up buying two pieces.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">P</div>
+          <div>
+            <div class="testimonial-name">Priya S.</div>
+            <div class="testimonial-product">Mumbai · Aurelia Solitaire Ring</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-1">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">I bought the Noor Heritage Bangle for my mother's 60th birthday. The craftsmanship is extraordinary. And the Mirvika Offer saved me enough for the gift wrapping and then some!</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div>
+            <div class="testimonial-name">Rahul M.</div>
+            <div class="testimonial-product">Bengaluru · Noor Heritage Bangle</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="testimonial-stars">
+          <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+        </div>
+        <p class="testimonial-text">Never thought I'd negotiate jewellery prices online, but Mirvika made it feel completely natural and premium. Not at all like a discount site. Really impressed with the experience.</p>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Ananya K.</div>
+            <div class="testimonial-product">Delhi · Celeste Tennis Bracelet</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     INSTAGRAM GRID
+     =========================== -->
+<section class="instagram-section section-pad--sm" aria-labelledby="instagram-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-8)">
+      <div class="section-label reveal">@mirvikaJewellers</div>
+      <h2 id="instagram-heading" class="section-heading reveal reveal-delay-1">Follow the <em>Mirvika story.</em></h2>
+    </div>
+
+    <div class="instagram-grid reveal">
+      <!-- Using jewellery images as placeholders -->
+      <div class="instagram-cell"><img src="assets/images/col_rings.jpg" alt="Gold solitaire ring" loading="lazy"><div class="instagram-cell__hover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+      <div class="instagram-cell"><img src="assets/images/col_earrings.jpg" alt="Vintage chandelier earrings" loading="lazy"><div class="instagram-cell__hover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+      <div class="instagram-cell"><img src="assets/images/lifestyle_model.jpg" alt="Model wearing Mirvika jewellery" loading="lazy"><div class="instagram-cell__hover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+      <div class="instagram-cell"><img src="assets/images/col_bangles.jpg" alt="Heritage gold bangles" loading="lazy"><div class="instagram-cell__hover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+      <div class="instagram-cell"><img src="assets/images/col_pendants.jpg" alt="Diamond pendant necklace" loading="lazy"><div class="instagram-cell__hover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+      <div class="instagram-cell"><img src="assets/images/philosophy.jpg" alt="Jewellery flat lay editorial" loading="lazy"><div class="instagram-cell__hover"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div></div>
+    </div>
+
+    <div class="text-center" style="margin-top:var(--space-6)">
+      <a href="https://instagram.com/mirvikaJewellers" target="_blank" rel="noopener" class="btn btn--outline">View on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     NEWSLETTER
+     =========================== -->
+<section class="newsletter-section" aria-labelledby="newsletter-heading">
+  <div class="container container--sm">
+    <div class="section-label reveal">Stay Connected</div>
+    <h2 id="newsletter-heading" class="newsletter-heading reveal reveal-delay-1">Little luxuries, delivered.</h2>
+    <p class="newsletter-subheading reveal reveal-delay-2">New drops, private offers and styling notes — occasionally.</p>
+
+    <form class="newsletter-form reveal reveal-delay-3" id="newsletter-form" novalidate>
+      <input type="email" class="form-input" placeholder="Your email address" aria-label="Email address" required>
+      <button type="submit" class="btn btn--gold">Join Us</button>
+    </form>
+    <div class="newsletter-success">
+      ✦ &nbsp;Thank you for joining us.
+    </div>
+  </div>
+</section>
+
+<!-- ===========================
+     FOOTER
+     =========================== -->
+<footer id="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="site-logo">Mirvika <span>Jewellers</span></div>
+        <p>Timeless jewellery. Personal service.<br>A better way to bargain.</p>
+        <div class="footer-social">
+          <a href="https://instagram.com/mirvikaJewellers" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Shop</div>
+        <div class="footer-links">
+          <a href="shop.html?cat=all">Collections</a>
+          <a href="shop.html?new=1">New Arrivals</a>
+          <a href="shop.html?bestseller=1">Bestsellers</a>
+          <a href="shop.html?occasion=Gift">Gifts</a>
+          <a href="shop.html?collection=Heritage">Heritage Collection</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Brand</div>
+        <div class="footer-links">
+          <a href="story.html">Our Story</a>
+          <a href="#the-offer">The Mirvika Offer™</a>
+          <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">Contact Us</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Support</div>
+        <div class="footer-links">
+          <a href="#">Shipping Policy</a>
+          <a href="#">Returns & Exchanges</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Care Guide</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2025 Mirvika Jewellers. All rights reserved.</div>
+      <div>Made with ♡ for lovers of fine jewellery.</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===========================
+     GLOBAL UI COMPONENTS
+     =========================== -->
+<!-- Overlay -->
+<div id="main-overlay" class="overlay" aria-hidden="true"></div>
+
+<!-- Toast container -->
+<div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+<!-- BAG DRAWER -->
+<div id="bag-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+  <div class="drawer-header">
+    <div class="drawer-title">
+      Your Bag
+      <small id="bag-drawer-count"></small>
+    </div>
+    <button class="drawer-close" data-close-bag aria-label="Close bag">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+
+  <div id="bag-drawer-empty" class="drawer-empty">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+    <p>Your bag is empty.</p>
+    <a href="shop.html?cat=all" class="btn btn--outline" data-close-bag>Explore Pieces</a>
+  </div>
+
+  <div id="bag-drawer-body" class="drawer-body"></div>
+
+  <div id="bag-drawer-footer" class="drawer-footer" style="display:none">
+    <div class="drawer-subtotal">
+      <span>Listed Total</span>
+      <span class="drawer-subtotal-price" id="bag-drawer-total">₹0</span>
+    </div>
+
+    <div class="drawer-offer-cta">
+      <p>Buying more than one?</p>
+      <small>Make an offer for your whole bag.</small>
+      <button class="btn btn--gold btn--sm" onclick="openBagOfferModal()">Make a Bag Offer</button>
+    </div>
+
+    <div class="drawer-actions">
+      <a href="bag.html" class="btn btn--primary btn--full">View Full Bag</a>
+      <button class="btn btn--outline btn--full" data-close-bag>Continue Shopping</button>
+    </div>
+  </div>
+</div>
+
+<!-- OFFER MODAL -->
+<div id="offer-modal" role="dialog" aria-modal="true" aria-labelledby="offer-modal-heading">
+  <div class="offer-modal__backdrop"></div>
+  <div class="offer-modal__card">
+    <button class="offer-modal__close" aria-label="Close offer">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+
+    <div class="offer-modal__label">The Mirvika Offer™</div>
+    <h2 id="offer-modal-heading" class="offer-modal__heading">Love it? Name your <em>price.</em></h2>
+    <p class="offer-modal__subheading">Let's find a number that feels right.</p>
+
+    <!-- Product preview -->
+    <div class="offer-product-preview">
+      <img id="offer-product-img" src="" alt="" width="60" height="60">
+      <div class="offer-product-info">
+        <div id="offer-product-name" class="offer-product-name"></div>
+        <div id="offer-product-listed" class="offer-product-listed"></div>
+      </div>
+    </div>
+
+    <!-- Offer response -->
+    <div id="offer-response" class="offer-response"></div>
+
+    <!-- Form area -->
+    <div id="offer-form-area">
+      <div class="offer-input-group">
+        <span class="offer-input-symbol" aria-hidden="true">₹</span>
+        <input type="number" id="offer-input" class="offer-input" placeholder="0" min="1"
+          aria-label="Your offer amount in Rupees" autocomplete="off">
+      </div>
+      <p class="offer-hint">Enter the price you'd like to pay. We respond with respect.</p>
+    </div>
+
+    <div class="offer-modal__footer">
+      <button id="offer-send-btn" class="btn btn--primary btn--full btn--lg">
+        Send My Offer
+      </button>
+      <button id="offer-accept-counter-btn" class="btn btn--gold btn--full" style="display:none">
+        Accept Offer
+      </button>
+      <button id="offer-whatsapp-btn" class="btn btn--whatsapp btn--full" style="display:none">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Continue on WhatsApp
+      </button>
+    </div>
+
+    <div class="offer-modal__trust">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="13" height="13" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      Your offer is private. We never share your details.
+    </div>
+  </div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div id="search-overlay" role="search" aria-label="Search jewellery">
+  <div class="search-box">
+    <div class="search-input-wrap">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg>
+      <input type="search" id="search-input" placeholder="Search rings, earrings, gold…" autocomplete="off" aria-label="Search jewellery">
+    </div>
+    <div id="search-results" class="search-results"></div>
+  </div>
+</div>
+
+<!-- ===========================
+     SCRIPTS
+     =========================== -->
+<script src="js/data/products.js"></script>
+<script src="js/config/bargaining.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/offer.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+</html>

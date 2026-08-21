@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Wishlist — Mirvika Jewellers</title>
+  <meta name="description" content="Your saved Mirvika Jewellers pieces. Add to bag or make a personal offer.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<div id="announcement-bar"><div class="bar-items"><div class="bar-item">Personal offers available on any piece</div></div></div>
+
+<header id="site-header">
+  <div class="container"><div class="header-inner">
+    <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+    <a href="index.html" class="site-logo">Mirvika <span>Jewellers</span></a>
+    <nav class="site-nav"><a href="shop.html?cat=all" class="nav-link">Collections</a><a href="shop.html?new=1" class="nav-link">New Arrivals</a><a href="shop.html?occasion=Gift" class="nav-link">Gifts</a><a href="story.html" class="nav-link">Our Story</a><a href="index.html#the-offer" class="nav-link nav-link--offer">The Mirvika Offer™</a></nav>
+    <div class="header-actions">
+      <button class="header-icon-btn" data-open-search aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg></button>
+      <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge wishlist-badge" style="display:none">0</span></a>
+      <button class="header-icon-btn" data-open-bag aria-label="Bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke-linecap="round" stroke-linejoin="round"/><line x1="3" y1="6" x2="21" y2="6" stroke-linecap="round"/><path d="M16 10a4 4 0 01-8 0" stroke-linecap="round"/></svg><span class="badge cart-badge" style="display:none">0</span></button>
+    </div>
+  </div></div>
+</header>
+
+<nav id="mobile-nav" class="mobile-nav"><button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button><a href="index.html" class="site-logo">Mirvika <span>Jewellers</span></a><div class="mobile-nav-links"><a href="shop.html?cat=all">Collections</a><a href="shop.html?new=1">New Arrivals</a><a href="story.html">Our Story</a></div></nav>
+
+<section class="page-hero">
+  <div class="section-label">Your Saved Pieces</div>
+  <h1 class="page-hero__heading">Your Wishlist</h1>
+  <p class="page-hero__sub" id="wishlist-sub">Pieces you've saved for later.</p>
+</section>
+
+<div class="container section-pad--sm" id="wishlist-container">
+  <!-- Empty state -->
+  <div id="wishlist-empty" style="display:none;text-align:center;padding:var(--space-24)">
+    <div style="font-size:3rem;margin-bottom:var(--space-4)">♡</div>
+    <h2 style="font-family:var(--font-serif);font-weight:300;font-size:var(--text-2xl);color:var(--text-primary);margin-bottom:var(--space-4)">Your wishlist is empty.</h2>
+    <p style="color:var(--text-muted);font-family:var(--font-serif);font-style:italic;margin-bottom:var(--space-6)">Save pieces you love and come back to them anytime.</p>
+    <a href="shop.html?cat=all" class="btn btn--primary">Explore All Jewellery</a>
+  </div>
+
+  <!-- Wishlist Grid -->
+  <div class="wishlist-grid" id="wishlist-grid"></div>
+</div>
+
+<!-- You may also love -->
+<section class="section-pad" style="background:var(--cream)" id="wishlist-suggestions" aria-labelledby="suggestions-heading">
+  <div class="container">
+    <div class="text-center" style="margin-bottom:var(--space-8)">
+      <div class="section-label">Discover More</div>
+      <h2 id="suggestions-heading" class="section-heading">You might also <em>love.</em></h2>
+    </div>
+    <div class="bestsellers-grid" id="suggestions-grid"></div>
+  </div>
+</section>
+
+<footer id="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><div class="site-logo">Mirvika <span>Jewellers</span></div><p>Timeless jewellery. Personal service.</p></div><div><div class="footer-col-title">Shop</div><div class="footer-links"><a href="shop.html?cat=all">Collections</a><a href="shop.html?new=1">New Arrivals</a></div></div></div><div class="footer-bottom"><div>© 2025 Mirvika Jewellers</div></div></div></footer>
+
+<div id="main-overlay" class="overlay"></div>
+<div id="toast-container" aria-live="polite"></div>
+
+<!-- Bag Drawer -->
+<div id="bag-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag"><div class="drawer-header"><div class="drawer-title">Your Bag <small id="bag-drawer-count"></small></div><button class="drawer-close" data-close-bag aria-label="Close bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div><div id="bag-drawer-empty" class="drawer-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><p>Your bag is empty.</p></div><div id="bag-drawer-body" class="drawer-body"></div><div id="bag-drawer-footer" class="drawer-footer" style="display:none"><div class="drawer-subtotal"><span>Listed Total</span><span class="drawer-subtotal-price" id="bag-drawer-total">₹0</span></div><div class="drawer-offer-cta"><p>Buying more than one?</p><small>Make an offer for your whole bag.</small><button class="btn btn--gold btn--sm" onclick="openBagOfferModal()">Make a Bag Offer</button></div><div class="drawer-actions"><a href="bag.html" class="btn btn--primary btn--full">View Full Bag</a><button class="btn btn--outline btn--full" data-close-bag>Continue Shopping</button></div></div></div>
+
+<!-- Offer Modal -->
+<div id="offer-modal" role="dialog" aria-modal="true" aria-labelledby="offer-modal-heading"><div class="offer-modal__backdrop"></div><div class="offer-modal__card"><button class="offer-modal__close" aria-label="Close offer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button><div class="offer-modal__label">The Mirvika Offer™</div><h2 id="offer-modal-heading" class="offer-modal__heading">Love it? Name your <em>price.</em></h2><p class="offer-modal__subheading">Let's find a number that feels right.</p><div class="offer-product-preview"><img id="offer-product-img" src="" alt="" width="60" height="60"><div class="offer-product-info"><div id="offer-product-name" class="offer-product-name"></div><div id="offer-product-listed" class="offer-product-listed"></div></div></div><div id="offer-response" class="offer-response"></div><div id="offer-form-area"><div class="offer-input-group"><span class="offer-input-symbol" aria-hidden="true">₹</span><input type="number" id="offer-input" class="offer-input" placeholder="0" min="1" aria-label="Your offer amount" autocomplete="off"></div><p class="offer-hint">Enter the price you'd like to pay.</p></div><div class="offer-modal__footer"><button id="offer-send-btn" class="btn btn--primary btn--full btn--lg">Send My Offer</button><button id="offer-accept-counter-btn" class="btn btn--gold btn--full" style="display:none">Accept Offer</button><button id="offer-whatsapp-btn" class="btn btn--whatsapp btn--full" style="display:none">Continue on WhatsApp</button></div></div></div>
+
+<div id="search-overlay" role="search"><div class="search-box"><div class="search-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input type="search" id="search-input" placeholder="Search rings, earrings, gold…" autocomplete="off" aria-label="Search jewellery"></div><div id="search-results" class="search-results"></div></div></div>
+
+<script src="js/data/products.js"></script>
+<script src="js/config/bargaining.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/offer.js"></script>
+<script>
+function renderWishlistPage() {
+  const ids     = wishlistGet();
+  const emptyEl = document.getElementById('wishlist-empty');
+  const grid    = document.getElementById('wishlist-grid');
+  const subEl   = document.getElementById('wishlist-sub');
+
+  if (ids.length === 0) {
+    if (emptyEl) emptyEl.style.display = 'block';
+    if (grid) grid.innerHTML = '';
+    return;
+  }
+
+  if (emptyEl) emptyEl.style.display = 'none';
+  if (subEl) subEl.textContent = `${ids.length} piece${ids.length !== 1 ? 's' : ''} saved.`;
+
+  const products = ids.map(id => getProductById(id)).filter(Boolean);
+  if (grid) {
+    grid.innerHTML = products.map(p => buildProductCard(p)).join('');
+    initReveal();
+  }
+
+  // Suggestions
+  const suggestions = PRODUCTS.filter(p => !ids.includes(p.id) && p.isBestseller).slice(0, 4);
+  const sugGrid = document.getElementById('suggestions-grid');
+  if (sugGrid) {
+    sugGrid.innerHTML = suggestions.map(p => buildProductCard(p)).join('');
+    initReveal();
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderWishlistPage();
+  document.addEventListener('mirvika:wishlist-updated', renderWishlistPage);
+});
+</script>
+</body>
+</html>

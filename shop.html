@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Jewellery — Mirvika Jewellers</title>
+  <meta name="description" content="Browse Mirvika Jewellers' complete collection of rings, earrings, necklaces, bracelets, bangles and more. Filter by category, price and occasion.">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<!-- Announcement Bar -->
+<div id="announcement-bar">
+  <div class="bar-items">
+    <div class="bar-item">Complimentary gift wrapping</div>
+    <span class="bar-sep">·</span>
+    <div class="bar-item">Quality assured</div>
+    <span class="bar-sep">·</span>
+    <div class="bar-item">Personal offers available</div>
+  </div>
+</div>
+
+<!-- Header -->
+<header id="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <a href="index.html" class="site-logo">Mirvika <span>Jewellers</span></a>
+      <nav class="site-nav">
+        <a href="shop.html?cat=all" class="nav-link">Collections</a>
+        <a href="shop.html?new=1" class="nav-link">New Arrivals</a>
+        <a href="shop.html?bestseller=1" class="nav-link">Bestsellers</a>
+        <a href="shop.html?occasion=Gift" class="nav-link">Gifts</a>
+        <a href="story.html" class="nav-link">Our Story</a>
+        <a href="index.html#the-offer" class="nav-link nav-link--offer">The Mirvika Offer™</a>
+      </nav>
+      <div class="header-actions">
+        <button class="header-icon-btn" data-open-search aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg></button>
+        <a href="wishlist.html" class="header-icon-btn" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="badge wishlist-badge" style="display:none">0</span></a>
+        <button class="header-icon-btn" data-open-bag aria-label="Bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke-linecap="round" stroke-linejoin="round"/><line x1="3" y1="6" x2="21" y2="6" stroke-linecap="round"/><path d="M16 10a4 4 0 01-8 0" stroke-linecap="round"/></svg><span class="badge cart-badge" style="display:none">0</span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Nav -->
+<nav id="mobile-nav" class="mobile-nav"><button id="mobile-nav-close" class="mobile-nav-close" aria-label="Close"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button><a href="index.html" class="site-logo">Mirvika <span>Jewellers</span></a><div class="mobile-nav-links"><a href="shop.html?cat=all">Collections</a><a href="shop.html?new=1">New Arrivals</a><a href="shop.html?bestseller=1">Bestsellers</a><a href="shop.html?occasion=Gift">Gifts</a><a href="story.html">Our Story</a><a href="index.html#the-offer" style="color:var(--gold)">The Mirvika Offer™</a></div></nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+  <div class="section-label" id="shop-label">All Jewellery</div>
+  <h1 class="page-hero__heading" id="shop-heading">The Mirvika Collection</h1>
+  <p class="page-hero__sub" id="shop-sub">Explore every piece. Make an offer on any.</p>
+</section>
+
+<!-- Mobile Filter Trigger -->
+<div class="container" style="padding-block:var(--space-4)">
+  <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--space-3)">
+    <button class="btn btn--outline btn--sm" id="filter-sheet-trigger" onclick="toggleFilterSheet()" style="display:none" aria-label="Open filters">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="6" x2="20" y2="6"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+      Filters
+    </button>
+    <div id="active-filters" style="display:flex;gap:var(--space-2);flex-wrap:wrap"></div>
+    <div style="margin-left:auto">
+      <select class="sort-select" id="sort-select" onchange="applySort(this.value)" aria-label="Sort products">
+        <option value="recommended">Recommended</option>
+        <option value="newest">Newest</option>
+        <option value="bestselling">Bestselling</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+      </select>
+    </div>
+  </div>
+</div>
+
+<!-- Main Layout -->
+<div class="container section-pad--sm">
+  <div class="products-layout">
+
+    <!-- Sidebar Filters -->
+    <aside class="filter-sidebar" id="filter-sidebar" aria-label="Product filters">
+      <div style="font-size:var(--text-xs);font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-primary);margin-bottom:var(--space-5);padding-bottom:var(--space-3);border-bottom:1px solid var(--border-subtle)">Filters</div>
+
+      <!-- Category -->
+      <div class="filter-group" id="filter-cat-group">
+        <div class="filter-group-title" onclick="toggleFilterGroup(this)">
+          Category <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="filter-options" id="filter-categories">
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="All" checked onchange="applyFilters()"> All</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Rings" onchange="applyFilters()"> Rings</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Earrings" onchange="applyFilters()"> Earrings</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Necklaces" onchange="applyFilters()"> Necklaces</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Bracelets" onchange="applyFilters()"> Bracelets</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Bangles" onchange="applyFilters()"> Bangles</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Chains" onchange="applyFilters()"> Chains</label>
+          <label class="filter-option"><input type="checkbox" data-filter="cat" value="Pendants" onchange="applyFilters()"> Pendants</label>
+        </div>
+      </div>
+
+      <!-- Price Range -->
+      <div class="filter-group" id="filter-price-group">
+        <div class="filter-group-title" onclick="toggleFilterGroup(this)">
+          Price <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="filter-options">
+          <label class="filter-option"><input type="checkbox" data-filter="price" value="0-5000" onchange="applyFilters()"> Under ₹5,000</label>
+          <label class="filter-option"><input type="checkbox" data-filter="price" value="5000-15000" onchange="applyFilters()"> ₹5,000–₹15,000</label>
+          <label class="filter-option"><input type="checkbox" data-filter="price" value="15000-30000" onchange="applyFilters()"> ₹15,000–₹30,000</label>
+          <label class="filter-option"><input type="checkbox" data-filter="price" value="30000-999999" onchange="applyFilters()"> ₹30,000+</label>
+        </div>
+      </div>
+
+      <!-- Material -->
+      <div class="filter-group" id="filter-mat-group">
+        <div class="filter-group-title" onclick="toggleFilterGroup(this)">
+          Material <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="filter-options">
+          <label class="filter-option"><input type="checkbox" data-filter="mat" value="18K Gold" onchange="applyFilters()"> 18K Gold</label>
+          <label class="filter-option"><input type="checkbox" data-filter="mat" value="22K Gold" onchange="applyFilters()"> 22K Gold</label>
+        </div>
+      </div>
+
+      <!-- Occasion -->
+      <div class="filter-group" id="filter-occ-group">
+        <div class="filter-group-title" onclick="toggleFilterGroup(this)">
+          Occasion <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polyline points="6 9 12 15 18 9"/></svg>
+        </div>
+        <div class="filter-options">
+          <label class="filter-option"><input type="checkbox" data-filter="occ" value="Everyday" onchange="applyFilters()"> Everyday</label>
+          <label class="filter-option"><input type="checkbox" data-filter="occ" value="Wedding" onchange="applyFilters()"> Wedding</label>
+          <label class="filter-option"><input type="checkbox" data-filter="occ" value="Party" onchange="applyFilters()"> Party</label>
+          <label class="filter-option"><input type="checkbox" data-filter="occ" value="Gift" onchange="applyFilters()"> Gift</label>
+          <label class="filter-option"><input type="checkbox" data-filter="occ" value="Festival" onchange="applyFilters()"> Festival</label>
+        </div>
+      </div>
+
+      <button class="btn btn--ghost" onclick="clearAllFilters()">Clear all filters</button>
+    </aside>
+
+    <!-- Products Main -->
+    <div class="products-main">
+      <div class="products-toolbar">
+        <div class="products-count" id="products-count">Showing 12 pieces</div>
+      </div>
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered by shop.js -->
+      </div>
+      <div id="no-products" style="display:none;text-align:center;padding:var(--space-16);font-family:var(--font-serif);font-style:italic;color:var(--text-muted)">
+        <div style="font-size:2rem;margin-bottom:var(--space-4)">◇</div>
+        No pieces match your filters.<br>
+        <button onclick="clearAllFilters()" class="btn btn--ghost" style="margin-top:var(--space-4)">Clear filters</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Mobile Filter Sheet -->
+<div id="filter-sheet" class="reveal">
+  <div class="sheet-handle"></div>
+  <div style="font-weight:500;font-size:var(--text-sm);margin-bottom:var(--space-4)">Filter Jewellery</div>
+  <!-- Cloned from sidebar via JS -->
+  <div id="filter-sheet-content"></div>
+  <button class="btn btn--primary btn--full" onclick="toggleFilterSheet()">Apply Filters</button>
+</div>
+
+<!-- Newsletter Strip -->
+<section class="newsletter-section" aria-labelledby="shop-newsletter-heading">
+  <div class="container container--sm" style="text-align:center">
+    <h2 id="shop-newsletter-heading" class="newsletter-heading">Little luxuries, delivered.</h2>
+    <p class="newsletter-subheading">New drops, private offers and styling notes — occasionally.</p>
+    <form class="newsletter-form" novalidate>
+      <input type="email" class="form-input" placeholder="Your email address" aria-label="Email address" required>
+      <button type="submit" class="btn btn--gold">Join Us</button>
+    </form>
+    <div class="newsletter-success"></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer id="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><div class="site-logo">Mirvika <span>Jewellers</span></div><p>Timeless jewellery. Personal service. A better way to bargain.</p><div class="footer-social"><a href="https://instagram.com/mirvikaJewellers" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a></div></div>
+      <div><div class="footer-col-title">Shop</div><div class="footer-links"><a href="shop.html?cat=all">Collections</a><a href="shop.html?new=1">New Arrivals</a><a href="shop.html?bestseller=1">Bestsellers</a><a href="shop.html?occasion=Gift">Gifts</a></div></div>
+      <div><div class="footer-col-title">Brand</div><div class="footer-links"><a href="story.html">Our Story</a><a href="index.html#the-offer">The Mirvika Offer™</a></div></div>
+      <div><div class="footer-col-title">Support</div><div class="footer-links"><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Privacy</a><a href="#">Terms</a></div></div>
+    </div>
+    <div class="footer-bottom"><div>© 2025 Mirvika Jewellers</div><div>Made with ♡ for lovers of fine jewellery.</div></div>
+  </div>
+</footer>
+
+<!-- Global UI -->
+<div id="main-overlay" class="overlay"></div>
+<div id="toast-container" aria-live="polite"></div>
+
+<!-- Bag Drawer (shared) -->
+<div id="bag-drawer" role="dialog" aria-modal="true" aria-label="Shopping bag">
+  <div class="drawer-header"><div class="drawer-title">Your Bag <small id="bag-drawer-count"></small></div><button class="drawer-close" data-close-bag aria-label="Close bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button></div>
+  <div id="bag-drawer-empty" class="drawer-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><p>Your bag is empty.</p><a href="shop.html?cat=all" class="btn btn--outline" data-close-bag>Explore Pieces</a></div>
+  <div id="bag-drawer-body" class="drawer-body"></div>
+  <div id="bag-drawer-footer" class="drawer-footer" style="display:none"><div class="drawer-subtotal"><span>Listed Total</span><span class="drawer-subtotal-price" id="bag-drawer-total">₹0</span></div><div class="drawer-offer-cta"><p>Buying more than one?</p><small>Make an offer for your whole bag.</small><button class="btn btn--gold btn--sm" onclick="openBagOfferModal()">Make a Bag Offer</button></div><div class="drawer-actions"><a href="bag.html" class="btn btn--primary btn--full">View Full Bag</a><button class="btn btn--outline btn--full" data-close-bag>Continue Shopping</button></div></div>
+</div>
+
+<!-- Offer Modal (shared) -->
+<div id="offer-modal" role="dialog" aria-modal="true" aria-labelledby="offer-modal-heading">
+  <div class="offer-modal__backdrop"></div>
+  <div class="offer-modal__card">
+    <button class="offer-modal__close" aria-label="Close offer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    <div class="offer-modal__label">The Mirvika Offer™</div>
+    <h2 id="offer-modal-heading" class="offer-modal__heading">Love it? Name your <em>price.</em></h2>
+    <p class="offer-modal__subheading">Let's find a number that feels right.</p>
+    <div class="offer-product-preview"><img id="offer-product-img" src="" alt="" width="60" height="60"><div class="offer-product-info"><div id="offer-product-name" class="offer-product-name"></div><div id="offer-product-listed" class="offer-product-listed"></div></div></div>
+    <div id="offer-response" class="offer-response"></div>
+    <div id="offer-form-area"><div class="offer-input-group"><span class="offer-input-symbol" aria-hidden="true">₹</span><input type="number" id="offer-input" class="offer-input" placeholder="0" min="1" aria-label="Your offer amount" autocomplete="off"></div><p class="offer-hint">Enter the price you'd like to pay.</p></div>
+    <div class="offer-modal__footer">
+      <button id="offer-send-btn" class="btn btn--primary btn--full btn--lg">Send My Offer</button>
+      <button id="offer-accept-counter-btn" class="btn btn--gold btn--full" style="display:none">Accept Offer</button>
+      <button id="offer-whatsapp-btn" class="btn btn--whatsapp btn--full" style="display:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Continue on WhatsApp</button>
+    </div>
+    <div class="offer-modal__trust"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" width="13" height="13" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Your offer is private.</div>
+  </div>
+</div>
+
+<!-- Search Overlay -->
+<div id="search-overlay" role="search"><div class="search-box"><div class="search-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35" stroke-linecap="round"/></svg><input type="search" id="search-input" placeholder="Search rings, earrings, gold…" autocomplete="off" aria-label="Search jewellery"></div><div id="search-results" class="search-results"></div></div></div>
+
+<script src="js/data/products.js"></script>
+<script src="js/config/bargaining.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/offer.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>
